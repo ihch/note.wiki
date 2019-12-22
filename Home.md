@@ -13,7 +13,7 @@ Welcome to the note wiki!
 - Echo
 
 ### infra
-- Docker
+- Docker(docker-compose)
 - MySQL
 - Nginx
 
