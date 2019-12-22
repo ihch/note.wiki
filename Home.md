@@ -15,7 +15,7 @@ Welcome to the note wiki!
 ### infra
 - Docker(docker-compose)
 - MySQL
-- Nginx
+- Nginx( or http-server)
 
 ## References
 - https://jp.vuejs.org/v2/cookbook/dockerize-vuejs-app.html
